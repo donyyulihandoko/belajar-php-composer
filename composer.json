@@ -1,0 +1,19 @@
+{
+    "name": "donyyulihandoko/belajar-php-composer",
+    "description": "belajar-php-composer",
+    "type": "project",
+    "authors": [
+        {
+            "name": "donyyulihandoko",
+            "email": "officialdonyyulihandoko@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\" : "src/"
+    }},
+    "require": {
+        "monolog/monolog": "2.2.0"
+    }
+
+}
